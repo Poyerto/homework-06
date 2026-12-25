@@ -1,0 +1,14 @@
+{
+  "name": "homework-06",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "client": "npm run dev -w client",
+    "server": "npm run start -w server",
+    "build": "npm run build --workspaces",
+    "test": "npm run build -w server && node --test server/test/items.test.cjs"
+  }
+}
